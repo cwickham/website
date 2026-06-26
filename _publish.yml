@@ -1,0 +1,4 @@
+- source: project
+  posit-connect-cloud:
+    - id: 019f0609-00de-9978-32a6-d8faf937f55b
+      url: https://connect.posit.cloud/cwickham/content/019f0609-00de-9978-32a6-d8faf937f55b

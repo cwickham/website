@@ -1,0 +1,5 @@
+---
+title: "Projects"
+---
+
+Some stuff I've done <https://quarto.org>

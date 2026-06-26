@@ -1,0 +1,15 @@
+color:
+  foreground: "#333333"
+  background: "#ffffff"
+  primary: "#acafc62f"
+
+typography:
+  fonts:
+    - family: Open Sans
+      source: bunny
+    - family: Roboto Slab
+      source: bunny
+  base:
+    family: Open Sans
+  headings:
+    family: Roboto Slab
